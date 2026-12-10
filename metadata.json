@@ -1,0 +1,6 @@
+{
+  "name": "Lourdes à Pied",
+  "description": "Carte accessible et guide piéton sans obstacles à Lourdes, avec itinéraires adaptés, mode contraste élevé, guidage podotactile et assistance vocale.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

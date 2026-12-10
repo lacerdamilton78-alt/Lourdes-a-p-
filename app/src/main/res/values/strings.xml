@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Lourdes à Pied</string>
+    <string name="nav_map">Carte</string>
+    <string name="nav_routes">Itinéraires</string>
+    <string name="nav_places">Lieux</string>
+    <string name="nav_audit">Analyse</string>
+    <string name="region_bh">Lourdes • BH</string>
+    <string name="region_fr">Sanctuaire • FR</string>
+    <string name="search_places_hint">Rechercher un lieu accessible, une rampe ou des toilettes…</string>
+    <string name="btn_zoom_in">Zoomer sur la carte</string>
+    <string name="btn_zoom_out">Dézoomer sur la carte</string>
+    <string name="btn_my_location">Centrer sur ma position</string>
+    <string name="btn_next_pin">Point accessible suivant</string>
+    <string name="btn_prev_pin">Point accessible précédent</string>
+    <string name="btn_high_contrast">Activer ou désactiver le contraste élevé</string>
+    <string name="btn_speak">Écouter la description accessible</string>
+    <string name="btn_open_external_maps">Ouvrir dans Google Maps</string>
+    <string name="btn_route_to">Tracer un itinéraire accessible</string>
+    <string name="btn_sync_osm">Mettre à jour via OpenStreetMap</string>
+    <string name="btn_report_point">Contribuer à la carte</string>
+    <string name="location_permission_rationale">Pour calculer la distance vers les points accessibles et afficher votre position sur la carte, veuillez autoriser l’accès à la localisation.</string>
+</resources>
